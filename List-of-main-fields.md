@@ -1,0 +1,13 @@
+`uid` - inner user identifier in the service (usually numeric or hash)
+
+`username` - username extracted (may be different with the given in letters case)
+
+`fullname` - first and last name of user
+
+`image` - user's avatar
+
+`image_bg` - background of user's profile (actual for twitter-like services)
+
+`follower_count` - number of users the user is following (not friends!)
+
+`following_count` - number of users following the user (subscribers)  
