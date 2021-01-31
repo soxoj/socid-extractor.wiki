@@ -10,4 +10,8 @@
 
 `follower_count` - number of users the user is following (not friends!)
 
-`following_count` - number of users following the user (subscribers)  
+`following_count` - number of users following the user (subscribers)
+
+`gender` - TBD acceptable values, now can be `f`, `male`, etc.
+
+`created_at` - the time of account registration. 
