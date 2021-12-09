@@ -19,3 +19,5 @@
 `url` - link to user's site, social network account, etc.; if there are a lot of urls or certain social networks labels, it's recommended to use `links` and specified field names like `twitter_username`, `twitter_url`
 
 `links` - list of links to user's sites, social networks accounts, etc.
+
+`location` - location of the user
